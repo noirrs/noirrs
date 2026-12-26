@@ -53,6 +53,16 @@
             "type": "macos app",
             "status": "active",
             "title": "developer"
+        },
+        {
+            "name": "Fortis One",
+            "description": "Security-focused personal command centre built with Go and Next.js, with replay-protected login and encrypted logs.",
+            "link": "https://github.com/noirrs/fortis-one-backend",
+            "image": "https://raw.githubusercontent.com/noirrs/noirrs/main/projects/fortis-one.png",
+            "type": "web app",
+            "status": "active",
+            "title": "developer",
+            "featured": true
         }
     ],
     "works": [
